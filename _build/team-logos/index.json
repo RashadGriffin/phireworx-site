@@ -63,6 +63,41 @@
           "#0D0D0D",
           "#5B9BD5"
         ]
+      },
+      {
+        "file": "estrella-foothills-ef-wolves.png",
+        "label": "EF wolves",
+        "team_colors": [
+          "#101010",
+          "#909090"
+        ],
+        "source": "NAS Team Logos: Estrella Foothills - EF wolves.png"
+      },
+      {
+        "file": "estrella-foothills-flag-football-wolf.png",
+        "label": "flag football wolf",
+        "team_colors": [
+          "#70B0D0",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Estrella Foothills - flag football wolf.png"
+      },
+      {
+        "file": "estrella-foothills-football-ef-white.png",
+        "label": "football EF white",
+        "team_colors": [
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Estrella Foothills - football EF white.png"
+      },
+      {
+        "file": "estrella-foothills-football-wolf.png",
+        "label": "football wolf",
+        "team_colors": [
+          "#90B0F0",
+          "#505050"
+        ],
+        "source": "NAS Team Logos: Estrella Foothills - football wolf.png"
       }
     ],
     "preferred": {
@@ -87,6 +122,15 @@
           "#8DB7E0",
           "#0D0D0D"
         ]
+      },
+      {
+        "file": "deer-valley-skyhawk.png",
+        "label": "Skyhawk",
+        "team_colors": [
+          "#3070B0",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Deer Valley - Skyhawk.png"
       }
     ],
     "preferred": {
@@ -232,5 +276,3097 @@
     "used_for": [
       "ABS27 Boys Soccer"
     ]
+  },
+  "asu-prep": {
+    "name": "ASU Prep",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "asu-prep-pitchfork.png",
+        "label": "pitchfork",
+        "team_colors": [
+          "#F0D030",
+          "#901050"
+        ],
+        "source": "NAS Team Logos: ASU Prep - pitchfork.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "ats": {
+    "name": "ATS",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "ats-runner-stars.png",
+        "label": "runner stars",
+        "team_colors": [
+          "#5090F0",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: ATS - runner stars.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-arrows": {
+    "name": "AZ Arrows",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-arrows-az-arrow.png",
+        "label": "AZ arrow",
+        "team_colors": [
+          "#F01010",
+          "#501010"
+        ],
+        "source": "NAS Team Logos: AZ Arrows - AZ arrow.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-boltz": {
+    "name": "AZ Boltz",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-boltz-bolt.png",
+        "label": "bolt",
+        "team_colors": [
+          "#303070",
+          "#D01030"
+        ],
+        "source": "NAS Team Logos: AZ Boltz - bolt.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-compass-prep": {
+    "name": "AZ Compass Prep",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-compass-prep-dragons-seal.png",
+        "label": "dragons seal",
+        "team_colors": [
+          "#90D050",
+          "#107030"
+        ],
+        "source": "NAS Team Logos: AZ Compass Prep - dragons seal.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-gems-cheer-and-dance": {
+    "name": "AZ Gems Cheer and Dance",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-gems-cheer-and-dance-diamond.png",
+        "label": "diamond",
+        "team_colors": [
+          "#5090F0",
+          "#9030D0"
+        ],
+        "source": "NAS Team Logos: AZ Gems Cheer and Dance - diamond.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-outlaws-volleyball": {
+    "name": "AZ Outlaws Volleyball",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-outlaws-volleyball-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#301030",
+          "#1050B0"
+        ],
+        "source": "NAS Team Logos: AZ Outlaws Volleyball - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-renegades": {
+    "name": "AZ Renegades",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-renegades-kids-bandit.png",
+        "label": "kids bandit",
+        "team_colors": [
+          "#909010",
+          "#F0D010"
+        ],
+        "source": "NAS Team Logos: AZ Renegades - kids bandit.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-saints": {
+    "name": "AZ Saints",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-saints-football-wordmark.png",
+        "label": "football wordmark",
+        "team_colors": [
+          "#D0B070",
+          "#301010"
+        ],
+        "source": "NAS Team Logos: AZ Saints - football wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-speed": {
+    "name": "AZ Speed",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-speed-sprinter.png",
+        "label": "sprinter",
+        "team_colors": [
+          "#903030",
+          "#F0F030"
+        ],
+        "source": "NAS Team Logos: AZ Speed - sprinter.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-storm-elite": {
+    "name": "AZ Storm Elite",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-storm-elite-bolt-ball.png",
+        "label": "bolt ball",
+        "team_colors": [
+          "#F0F0F0",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: AZ Storm Elite - bolt ball.png"
+      },
+      {
+        "file": "az-storm-elite-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#703090",
+          "#90D050"
+        ],
+        "source": "NAS Team Logos: AZ Storm Elite - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-suns": {
+    "name": "AZ Suns",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-suns-football-badge-new.png",
+        "label": "football badge new",
+        "team_colors": [
+          "#703090",
+          "#F0B010"
+        ],
+        "source": "NAS Team Logos: AZ Suns - football badge new.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-venom": {
+    "name": "AZ Venom",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-venom-az-wordmark.png",
+        "label": "AZ wordmark",
+        "team_colors": [
+          "#101030",
+          "#B0B0B0"
+        ],
+        "source": "NAS Team Logos: AZ Venom - AZ wordmark.png"
+      },
+      {
+        "file": "az-venom-snake-head.png",
+        "label": "snake head",
+        "team_colors": [
+          "#103050",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: AZ Venom - snake head.png"
+      },
+      {
+        "file": "az-venom-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#103050",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: AZ Venom - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-volleyball-academy": {
+    "name": "AZ Volleyball Academy",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-volleyball-academy-state-badge.png",
+        "label": "state badge",
+        "team_colors": [
+          "#F0D010",
+          "#D03030"
+        ],
+        "source": "NAS Team Logos: AZ Volleyball Academy - state badge.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-wardogs": {
+    "name": "AZ Wardogs",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-wardogs-dog-head.png",
+        "label": "dog head",
+        "team_colors": [
+          "#B01030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: AZ Wardogs - dog head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "az-wolves": {
+    "name": "AZ Wolves",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "az-wolves-gold-seal.png",
+        "label": "gold seal",
+        "team_colors": [
+          "#F0F070",
+          "#D0B030"
+        ],
+        "source": "NAS Team Logos: AZ Wolves - gold seal.tif"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "azone-volleyball-club": {
+    "name": "AZone Volleyball Club",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "azone-volleyball-club-logo-white-box.png",
+        "label": "logo white box",
+        "team_colors": [
+          "#F03030",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: AZone Volleyball Club - logo white box.png"
+      },
+      {
+        "file": "azone-volleyball-club-logo.png",
+        "label": "logo",
+        "team_colors": [
+          "#F03030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: AZone Volleyball Club - logo.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "agua-fria": {
+    "name": "Agua Fria",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "agua-fria-owl-head.png",
+        "label": "owl head",
+        "team_colors": [
+          "#D01030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Agua Fria - owl head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "amazons-volleyball": {
+    "name": "Amazons Volleyball",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "amazons-volleyball-shield.png",
+        "label": "shield",
+        "team_colors": [
+          "#703090",
+          "#B090D0"
+        ],
+        "source": "NAS Team Logos: Amazons Volleyball - shield.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "american-leadership-academy": {
+    "name": "American Leadership Academy",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "american-leadership-academy-lion-triangle.png",
+        "label": "lion triangle",
+        "team_colors": [
+          "#103050",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: American Leadership Academy - lion triangle.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "arizona-cheetahs-track-club": {
+    "name": "Arizona Cheetahs Track Club",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "arizona-cheetahs-track-club-badge.png",
+        "label": "badge",
+        "team_colors": [
+          "#B03030",
+          "#303030"
+        ],
+        "source": "NAS Team Logos: Arizona Cheetahs Track Club - badge.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "arizona-surf-soccer-club": {
+    "name": "Arizona Surf Soccer Club",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "arizona-surf-soccer-club-shield.png",
+        "label": "shield",
+        "team_colors": [
+          "#305090",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Arizona Surf Soccer Club - shield.png"
+      },
+      {
+        "file": "arizona-surf-soccer-club-wordmark-white.png",
+        "label": "wordmark white",
+        "team_colors": [
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Arizona Surf Soccer Club - wordmark white.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "avondale-little-league": {
+    "name": "Avondale Little League",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "avondale-little-league-star-wordmark.png",
+        "label": "star wordmark",
+        "team_colors": [
+          "#901030",
+          "#B05070"
+        ],
+        "source": "NAS Team Logos: Avondale Little League - star wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "b2b-volleyball": {
+    "name": "B2B Volleyball",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "b2b-volleyball-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#B0F030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: B2B Volleyball - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "bandits-arizona": {
+    "name": "Bandits Arizona",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "bandits-arizona-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#F03030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Bandits Arizona - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "blackhawks": {
+    "name": "Blackhawks",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "blackhawks-hawk-head.png",
+        "label": "hawk head",
+        "team_colors": [
+          "#F0B030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Blackhawks - hawk head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "bourgade-catholic": {
+    "name": "Bourgade Catholic",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "bourgade-catholic-bc-eagle.png",
+        "label": "BC eagle",
+        "team_colors": [
+          "#103070",
+          "#F0D010"
+        ],
+        "source": "NAS Team Logos: Bourgade Catholic - BC eagle.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "buckeye-hawks": {
+    "name": "Buckeye Hawks",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "buckeye-hawks-hawk.png",
+        "label": "hawk",
+        "team_colors": [
+          "#103090",
+          "#F0B010"
+        ],
+        "source": "NAS Team Logos: Buckeye Hawks - hawk.tif"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "cactus": {
+    "name": "Cactus",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "cactus-cobra.png",
+        "label": "cobra",
+        "team_colors": [
+          "#70B0D0",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Cactus - cobra.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "cactus-canyon": {
+    "name": "Cactus Canyon",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "cactus-canyon-c-horse-white.png",
+        "label": "C horse white",
+        "team_colors": [
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Cactus Canyon - C horse white.png"
+      },
+      {
+        "file": "cactus-canyon-basketball-pegasus-white.png",
+        "label": "basketball pegasus white",
+        "team_colors": [
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Cactus Canyon - basketball pegasus white.png"
+      },
+      {
+        "file": "cactus-canyon-main.png",
+        "label": "main",
+        "team_colors": [
+          "#503090",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Cactus Canyon - main.png"
+      },
+      {
+        "file": "cactus-canyon-pegasus.png",
+        "label": "pegasus",
+        "team_colors": [
+          "#301070",
+          "#D0D0D0"
+        ],
+        "source": "NAS Team Logos: Cactus Canyon - pegasus.png"
+      },
+      {
+        "file": "cactus-canyon-wrestling-c-white.png",
+        "label": "wrestling C white",
+        "team_colors": [
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Cactus Canyon - wrestling C white.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "chavez": {
+    "name": "Chavez",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "chavez-champions-winged-horse-wordmark.png",
+        "label": "champions winged horse wordmark",
+        "team_colors": [
+          "#503090",
+          "#90B0B0"
+        ],
+        "source": "NAS Team Logos: Cactus Canyon - winged horse wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "camelback": {
+    "name": "Camelback",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "camelback-spartans.png",
+        "label": "spartans",
+        "team_colors": [
+          "#105090",
+          "#F07030"
+        ],
+        "source": "NAS Team Logos: Camelback - spartans.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "campo-verde": {
+    "name": "Campo Verde",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "campo-verde-coyote-head.png",
+        "label": "coyote head",
+        "team_colors": [
+          "#B07030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Campo Verde - coyote head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "canyon-view": {
+    "name": "Canyon View",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "canyon-view-flag-football-seal-hi-res.png",
+        "label": "flag football seal hi-res",
+        "team_colors": [
+          "#105090",
+          "#101030"
+        ],
+        "source": "NAS Team Logos: Canyon View - flag football seal hi-res.tif"
+      },
+      {
+        "file": "canyon-view-jaguar.png",
+        "label": "jaguar",
+        "team_colors": [
+          "#105090",
+          "#101030"
+        ],
+        "source": "NAS Team Logos: Canyon View - jaguar.png"
+      },
+      {
+        "file": "canyon-view-main-cv-interlock.png",
+        "label": "main CV interlock",
+        "team_colors": [
+          "#105090",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Canyon View - main CV interlock.png"
+      },
+      {
+        "file": "canyon-view-track-cv-wings.png",
+        "label": "track CV wings",
+        "team_colors": [
+          "#105090",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Canyon View - track CV wings.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "carl-hayden": {
+    "name": "Carl Hayden",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "carl-hayden-ch-falcon.png",
+        "label": "CH falcon",
+        "team_colors": [
+          "#F0D030",
+          "#3050B0"
+        ],
+        "source": "NAS Team Logos: Carl Hayden - CH falcon.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "casa-grande": {
+    "name": "Casa Grande",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "casa-grande-cougar-head.png",
+        "label": "cougar head",
+        "team_colors": [
+          "#F0B030",
+          "#105090"
+        ],
+        "source": "NAS Team Logos: Casa Grande - cougar head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "caurus-academy": {
+    "name": "Caurus Academy",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "caurus-academy-wolf-swoosh.png",
+        "label": "wolf swoosh",
+        "team_colors": [
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Caurus Academy - wolf swoosh.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "centennial": {
+    "name": "Centennial",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "centennial-coyote-head.png",
+        "label": "coyote head",
+        "team_colors": [
+          "#101050",
+          "#D01010"
+        ],
+        "source": "NAS Team Logos: Centennial - coyote head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "central": {
+    "name": "Central",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "central-bobcat-head.png",
+        "label": "bobcat head",
+        "team_colors": [
+          "#301030",
+          "#F01030"
+        ],
+        "source": "NAS Team Logos: Central - bobcat head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "chandler": {
+    "name": "Chandler",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "chandler-c-wolf.png",
+        "label": "C wolf",
+        "team_colors": [
+          "#305090",
+          "#301030"
+        ],
+        "source": "NAS Team Logos: Chandler - C wolf.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "copper-canyon": {
+    "name": "Copper Canyon",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "copper-canyon-cc-spear.png",
+        "label": "CC spear",
+        "team_colors": [
+          "#D07030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Copper Canyon - CC spear.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "corona-del-sol": {
+    "name": "Corona del Sol",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "corona-del-sol-aztec.png",
+        "label": "aztec",
+        "team_colors": [
+          "#F09010",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Corona del Sol - aztec.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "coronado": {
+    "name": "Coronado",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "coronado-dons-shield.png",
+        "label": "dons shield",
+        "team_colors": [
+          "#D01030",
+          "#303070"
+        ],
+        "source": "NAS Team Logos: Coronado - dons shield.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "deer-valley-pop-warner": {
+    "name": "Deer Valley Pop Warner",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "deer-valley-pop-warner-dv-seal.png",
+        "label": "DV seal",
+        "team_colors": [
+          "#105090",
+          "#901030"
+        ],
+        "source": "NAS Team Logos: Deer Valley Pop Warner - DV seal.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "demon-district": {
+    "name": "Demon District",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "demon-district-dd-trident.png",
+        "label": "DD trident",
+        "team_colors": [
+          "#D03030",
+          "#F0D0D0"
+        ],
+        "source": "NAS Team Logos: Demon District - DD trident.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "demons": {
+    "name": "Demons",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "demons-cartoon-devil.png",
+        "label": "cartoon devil",
+        "team_colors": [
+          "#F01030",
+          "#301030"
+        ],
+        "source": "NAS Team Logos: Demons - cartoon devil.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "desert-edge": {
+    "name": "Desert Edge",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "desert-edge-de.png",
+        "label": "DE",
+        "team_colors": [
+          "#B05030",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Desert Edge - DE.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "desert-vista": {
+    "name": "Desert Vista",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "desert-vista-dv-lightning.png",
+        "label": "DV lightning",
+        "team_colors": [
+          "#101030",
+          "#D0B090"
+        ],
+        "source": "NAS Team Logos: Desert Vista - DV lightning.png"
+      },
+      {
+        "file": "desert-vista-track-dv.png",
+        "label": "track DV",
+        "team_colors": [
+          "#103050",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Desert Vista - track DV.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "do-right-track-and-field": {
+    "name": "Do Right Track and Field",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "do-right-track-and-field-badge.png",
+        "label": "badge",
+        "team_colors": [
+          "#10B090",
+          "#301010"
+        ],
+        "source": "NAS Team Logos: Do Right Track and Field - badge.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "fc-arizona": {
+    "name": "FC Arizona",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "fc-arizona-shield.png",
+        "label": "shield",
+        "team_colors": [
+          "#101050",
+          "#907030"
+        ],
+        "source": "NAS Team Logos: FC Arizona - shield.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "fw-gators": {
+    "name": "FW Gators",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "fw-gators-gator.png",
+        "label": "gator",
+        "team_colors": [
+          "#F0B010",
+          "#701050"
+        ],
+        "source": "NAS Team Logos: FW Gators - gator.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "fw-snakes": {
+    "name": "FW Snakes",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "fw-snakes-snake.png",
+        "label": "snake",
+        "team_colors": [
+          "#301010",
+          "#F0B010"
+        ],
+        "source": "NAS Team Logos: FW Snakes - snake.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "fw-steelers": {
+    "name": "FW Steelers",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "fw-steelers-logo.png",
+        "label": "logo",
+        "team_colors": [
+          "#301010",
+          "#F0D030"
+        ],
+        "source": "NAS Team Logos: FW Steelers - logo.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "fw-wranglers": {
+    "name": "FW Wranglers",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "fw-wranglers-bronco.png",
+        "label": "bronco",
+        "team_colors": [
+          "#703030",
+          "#F0B030"
+        ],
+        "source": "NAS Team Logos: FW Wranglers - bronco.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "fairfax": {
+    "name": "Fairfax",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "fairfax-baseball-ffx-stampede.png",
+        "label": "baseball FFX stampede",
+        "team_colors": [
+          "#103050",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Fairfax - baseball FFX stampede.png"
+      },
+      {
+        "file": "fairfax-stampede.png",
+        "label": "stampede",
+        "team_colors": [
+          "#101070",
+          "#90D0F0"
+        ],
+        "source": "NAS Team Logos: Fairfax - stampede.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "far-west-demons": {
+    "name": "Far West Demons",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "far-west-demons-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#301010"
+        ],
+        "source": "NAS Team Logos: Far West Demons - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "fire-dawgs": {
+    "name": "Fire Dawgs",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "fire-dawgs-skull-axes.png",
+        "label": "skull axes",
+        "team_colors": [
+          "#B03030",
+          "#701010"
+        ],
+        "source": "NAS Team Logos: Fire Dawgs - skull axes.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "future-u": {
+    "name": "Future U",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "future-u-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Future U - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "goldwater": {
+    "name": "Goldwater",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "goldwater-bulldog.png",
+        "label": "bulldog",
+        "team_colors": [
+          "#F0B010"
+        ],
+        "source": "NAS Team Logos: Goldwater - bulldog.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "goodyear": {
+    "name": "Goodyear",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "goodyear-maverick.png",
+        "label": "maverick",
+        "team_colors": [
+          "#103050",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Goodyear - maverick.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "gunners-volleyball-club": {
+    "name": "Gunners Volleyball Club",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "gunners-volleyball-club-gvc.png",
+        "label": "GVC",
+        "team_colors": [
+          "#701010",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Gunners Volleyball Club - GVC.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "hbhf": {
+    "name": "HBHF",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "hbhf-club-shield.png",
+        "label": "club shield",
+        "team_colors": [
+          "#101030",
+          "#303070"
+        ],
+        "source": "NAS Team Logos: HBHF - club shield.png"
+      },
+      {
+        "file": "hbhf-club-wordmark.png",
+        "label": "club wordmark",
+        "team_colors": [
+          "#D03030",
+          "#303070"
+        ],
+        "source": "NAS Team Logos: HBHF - club wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "hamilton": {
+    "name": "Hamilton",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "hamilton-huskies-script.png",
+        "label": "huskies script",
+        "team_colors": [
+          "#701010",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Hamilton - huskies script.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "hawaiian-time-volleyball": {
+    "name": "Hawaiian Time Volleyball",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "hawaiian-time-volleyball-ball.png",
+        "label": "ball",
+        "team_colors": [
+          "#303010",
+          "#D03030"
+        ],
+        "source": "NAS Team Logos: Hawaiian Time Volleyball - ball.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "heritage-academy": {
+    "name": "Heritage Academy",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "heritage-academy-flag.png",
+        "label": "flag",
+        "team_colors": [
+          "#B03030",
+          "#301050"
+        ],
+        "source": "NAS Team Logos: Heritage Academy - flag.png"
+      },
+      {
+        "file": "heritage-academy-heroes-wordmark.png",
+        "label": "heroes wordmark",
+        "team_colors": [
+          "#101030",
+          "#D03050"
+        ],
+        "source": "NAS Team Logos: Heritage Academy - heroes wordmark.png"
+      },
+      {
+        "file": "heritage-academy-patriot-head.png",
+        "label": "patriot head",
+        "team_colors": [
+          "#101050",
+          "#D03030"
+        ],
+        "source": "NAS Team Logos: Heritage Academy - patriot head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "highland-prep": {
+    "name": "Highland Prep",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "highland-prep-honey-badger.png",
+        "label": "honey badger",
+        "team_colors": [
+          "#F0D030",
+          "#303030"
+        ],
+        "source": "NAS Team Logos: Highland Prep - honey badger.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "hope-career-readiness-academy": {
+    "name": "Hope Career Readiness Academy",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "hope-career-readiness-academy-hornets.png",
+        "label": "hornets",
+        "team_colors": [
+          "#303090",
+          "#F0D010"
+        ],
+        "source": "NAS Team Logos: Hope Career Readiness Academy - hornets.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "horizon": {
+    "name": "Horizon",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "horizon-h.png",
+        "label": "H",
+        "team_colors": [
+          "#F0B010",
+          "#105030"
+        ],
+        "source": "NAS Team Logos: Horizon - H.png"
+      },
+      {
+        "file": "horizon-husky-head.png",
+        "label": "husky head",
+        "team_colors": [
+          "#107030",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Horizon - husky head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "jets": {
+    "name": "Jets",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "jets-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#307030"
+        ],
+        "source": "NAS Team Logos: Jets - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "john-paul-ii": {
+    "name": "John Paul II",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "john-paul-ii-jp2-lions.png",
+        "label": "JP2 lions",
+        "team_colors": [
+          "#107090",
+          "#70D0D0"
+        ],
+        "source": "NAS Team Logos: John Paul II - JP2 lions.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "jr-demons": {
+    "name": "Jr Demons",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "jr-demons-devil-head.png",
+        "label": "devil head",
+        "team_colors": [
+          "#F03030",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Jr Demons - devil head.png"
+      },
+      {
+        "file": "jr-demons-football-wordmark.png",
+        "label": "football wordmark",
+        "team_colors": [
+          "#D01010",
+          "#501010"
+        ],
+        "source": "NAS Team Logos: Jr Demons - football wordmark.tif"
+      },
+      {
+        "file": "jr-demons-trident.png",
+        "label": "trident",
+        "team_colors": [
+          "#D03030"
+        ],
+        "source": "NAS Team Logos: Jr Demons - trident.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "jr-monsoon": {
+    "name": "Jr Monsoon",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "jr-monsoon-football.png",
+        "label": "football",
+        "team_colors": [
+          "#503090",
+          "#301010"
+        ],
+        "source": "NAS Team Logos: Jr Monsoon - football.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "jr-stallions": {
+    "name": "Jr Stallions",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "jr-stallions-sr.png",
+        "label": "SR",
+        "team_colors": [
+          "#F0B030",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Jr Stallions - SR.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "jr-tigers": {
+    "name": "Jr Tigers",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "jr-tigers-wordmark-white.png",
+        "label": "wordmark white",
+        "team_colors": [
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Jr Tigers - wordmark white.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "jr-vipers": {
+    "name": "Jr Vipers",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "jr-vipers-v-snake.png",
+        "label": "V snake",
+        "team_colors": [
+          "#D0B050",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Jr Vipers - V snake.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "kcva": {
+    "name": "KCVA",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "kcva-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#D01010",
+          "#F09090"
+        ],
+        "source": "NAS Team Logos: KCVA - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "knights-archery": {
+    "name": "Knights Archery",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "knights-archery-knight-archer.png",
+        "label": "knight archer",
+        "team_colors": [
+          "#101010",
+          "#909070"
+        ],
+        "source": "NAS Team Logos: Knights Archery - knight archer.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "lady-dynamites-volleyball": {
+    "name": "Lady Dynamites Volleyball",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "lady-dynamites-volleyball-ball.png",
+        "label": "ball",
+        "team_colors": [
+          "#F03030",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Lady Dynamites Volleyball - ball.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "laveen-lobos": {
+    "name": "Laveen Lobos",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "laveen-lobos-wolf-head.png",
+        "label": "wolf head",
+        "team_colors": [
+          "#B03030",
+          "#303030"
+        ],
+        "source": "NAS Team Logos: Laveen Lobos - wolf head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "laveen-stampede": {
+    "name": "Laveen Stampede",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "laveen-stampede-football-horse.png",
+        "label": "football horse",
+        "team_colors": [
+          "#101050",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Laveen Stampede - football horse.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "laveen-youth-sports": {
+    "name": "Laveen Youth Sports",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "laveen-youth-sports-shield.png",
+        "label": "shield",
+        "team_colors": [
+          "#F0F010",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Laveen Youth Sports - shield.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "leading-edge-academy": {
+    "name": "Leading Edge Academy",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "leading-edge-academy-spartan-helmet.png",
+        "label": "spartan helmet",
+        "team_colors": [
+          "#B01010",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Leading Edge Academy - spartan helmet.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "liberty": {
+    "name": "Liberty",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "liberty-l-claw.png",
+        "label": "L claw",
+        "team_colors": [
+          "#F03030",
+          "#301010"
+        ],
+        "source": "NAS Team Logos: Liberty - L claw.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "lion-power-sprint-club": {
+    "name": "Lion Power Sprint Club",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "lion-power-sprint-club-lion.png",
+        "label": "lion",
+        "team_colors": [
+          "#D09050",
+          "#D01010"
+        ],
+        "source": "NAS Team Logos: Lion Power Sprint Club - lion.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "mit": {
+    "name": "MIT",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "mit-eagle-crest.png",
+        "label": "eagle crest",
+        "team_colors": [
+          "#B09030"
+        ],
+        "source": "NAS Team Logos: MIT - eagle crest.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "marcos-de-niza": {
+    "name": "Marcos de Niza",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "marcos-de-niza-padre.png",
+        "label": "padre",
+        "team_colors": [
+          "#F0D010",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Marcos de Niza - padre.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "maryvale": {
+    "name": "Maryvale",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "maryvale-m-panther.png",
+        "label": "M panther",
+        "team_colors": [
+          "#F0B010",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Maryvale - M panther.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "mcclintock": {
+    "name": "McClintock",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "mcclintock-cm-chargers.png",
+        "label": "CM chargers",
+        "team_colors": [
+          "#103050",
+          "#D01030"
+        ],
+        "source": "NAS Team Logos: McClintock - CM chargers.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "metro-tech": {
+    "name": "Metro Tech",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "metro-tech-knight-shield.png",
+        "label": "knight shield",
+        "team_colors": [
+          "#701010",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Metro Tech - knight shield.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "mica-mountain": {
+    "name": "Mica Mountain",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "mica-mountain-thunderbolts-m.png",
+        "label": "thunderbolts M",
+        "team_colors": [
+          "#90B0D0",
+          "#D0D0F0"
+        ],
+        "source": "NAS Team Logos: Mica Mountain - thunderbolts M.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "millennium": {
+    "name": "Millennium",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "millennium-band-marching-tigers.png",
+        "label": "band marching tigers",
+        "team_colors": [
+          "#701090",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Millennium - band marching tigers.png"
+      },
+      {
+        "file": "millennium-tiger-head.png",
+        "label": "tiger head",
+        "team_colors": [
+          "#703090",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Millennium - tiger head.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "mingus": {
+    "name": "Mingus",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "mingus-pirate-flag.png",
+        "label": "pirate flag",
+        "team_colors": [
+          "#D03030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Mingus - pirate flag.png"
+      },
+      {
+        "file": "mingus-pirate.png",
+        "label": "pirate",
+        "team_colors": [
+          "#F0B070",
+          "#B03030"
+        ],
+        "source": "NAS Team Logos: Mingus - pirate.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "moon-valley": {
+    "name": "Moon Valley",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "moon-valley-m.png",
+        "label": "M",
+        "team_colors": [
+          "#F05030",
+          "#303070"
+        ],
+        "source": "NAS Team Logos: Moon Valley - M.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "mountain-pointe": {
+    "name": "Mountain Pointe",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "mountain-pointe-mp.png",
+        "label": "MP",
+        "team_colors": [
+          "#701010",
+          "#F0D030"
+        ],
+        "source": "NAS Team Logos: Mountain Pointe - MP.png"
+      },
+      {
+        "file": "mountain-pointe-lion-oval.png",
+        "label": "lion oval",
+        "team_colors": [
+          "#701010",
+          "#F0D030"
+        ],
+        "source": "NAS Team Logos: Mountain Pointe - lion oval.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "mountain-ridge": {
+    "name": "Mountain Ridge",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "mountain-ridge-mountain-lion.png",
+        "label": "mountain lion",
+        "team_colors": [
+          "#701010",
+          "#F0D0D0"
+        ],
+        "source": "NAS Team Logos: Mountain Ridge - mountain lion.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "north": {
+    "name": "North",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "north-n-mustang.png",
+        "label": "N mustang",
+        "team_colors": [
+          "#103090",
+          "#F03010"
+        ],
+        "source": "NAS Team Logos: North - N mustang.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "north-canyon": {
+    "name": "North Canyon",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "north-canyon-rattler.png",
+        "label": "rattler",
+        "team_colors": [
+          "#9010B0",
+          "#F0D0F0"
+        ],
+        "source": "NAS Team Logos: North Canyon - rattler.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "otb-cowboys": {
+    "name": "OTB Cowboys",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "otb-cowboys-star.png",
+        "label": "star",
+        "team_colors": [
+          "#103050",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: OTB Cowboys - star.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "phx-all-stars": {
+    "name": "PHX All-Stars",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "phx-all-stars-camo.png",
+        "label": "camo",
+        "team_colors": [
+          "#F0B010",
+          "#F0D0B0"
+        ],
+        "source": "NAS Team Logos: PHX All-Stars - camo.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "paideia-academy": {
+    "name": "Paideia Academy",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "paideia-academy-owls.png",
+        "label": "owls",
+        "team_colors": [
+          "#303090",
+          "#F0D030"
+        ],
+        "source": "NAS Team Logos: Paideia Academy - owls.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "peoria": {
+    "name": "Peoria",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "peoria-panther.png",
+        "label": "panther",
+        "team_colors": [
+          "#109050",
+          "#F0B030"
+        ],
+        "source": "NAS Team Logos: Peoria - panther.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "peoria-panthers-elite": {
+    "name": "Peoria Panthers Elite",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "peoria-panthers-elite-panther.png",
+        "label": "panther",
+        "team_colors": [
+          "#109050",
+          "#F0D030"
+        ],
+        "source": "NAS Team Logos: Peoria Panthers Elite - panther.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "phoenix-christian": {
+    "name": "Phoenix Christian",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "phoenix-christian-cougar.png",
+        "label": "cougar",
+        "team_colors": [
+          "#709030",
+          "#303030"
+        ],
+        "source": "NAS Team Logos: Phoenix Christian - cougar.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "phoenix-college": {
+    "name": "Phoenix College",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "phoenix-college-bears.png",
+        "label": "bears",
+        "team_colors": [
+          "#103050",
+          "#F0D070"
+        ],
+        "source": "NAS Team Logos: Phoenix College - bears.svg"
+      },
+      {
+        "file": "phoenix-college-mens-basketball.png",
+        "label": "mens basketball",
+        "team_colors": [
+          "#103070",
+          "#F0D070"
+        ],
+        "source": "NAS Team Logos: Phoenix College - mens basketball.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "phoenix-swim-club": {
+    "name": "Phoenix Swim Club",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "phoenix-swim-club-phoenix.png",
+        "label": "phoenix",
+        "team_colors": [
+          "#D03030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Phoenix Swim Club - phoenix.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "phoenix-union-district": {
+    "name": "Phoenix Union District",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "phoenix-union-district-pxu.png",
+        "label": "PXU",
+        "team_colors": [
+          "#D01030",
+          "#505050"
+        ],
+        "source": "NAS Team Logos: Phoenix Union District - PXU.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "playmakers-ghost": {
+    "name": "Playmakers Ghost",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "playmakers-ghost-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#F070B0",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Playmakers Ghost - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "poison-volleyball": {
+    "name": "Poison Volleyball",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "poison-volleyball-p-crown.png",
+        "label": "P crown",
+        "team_colors": [
+          "#F0D0F0",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Poison Volleyball - P crown.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "pop-warner": {
+    "name": "Pop Warner",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "pop-warner-national.png",
+        "label": "national",
+        "team_colors": [
+          "#101030",
+          "#D03030"
+        ],
+        "source": "NAS Team Logos: Pop Warner - national.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "premier-rising-sports": {
+    "name": "Premier Rising Sports",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "premier-rising-sports-shield.png",
+        "label": "shield",
+        "team_colors": [
+          "#D03030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Premier Rising Sports - shield.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "raiders-az": {
+    "name": "Raiders AZ",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "raiders-az-shield.png",
+        "label": "shield",
+        "team_colors": [
+          "#101010",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Raiders AZ - shield.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "raymond-s-kellis": {
+    "name": "Raymond S Kellis",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "raymond-s-kellis-cougar.png",
+        "label": "cougar",
+        "team_colors": [
+          "#F0D0B0"
+        ],
+        "source": "NAS Team Logos: Raymond S Kellis - cougar.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "red-army": {
+    "name": "Red Army",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "red-army-skull-helmet.png",
+        "label": "skull helmet",
+        "team_colors": [
+          "#F01010",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Red Army - skull helmet.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "rio-vista-little-league": {
+    "name": "Rio Vista Little League",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "rio-vista-little-league-rvll.png",
+        "label": "RVLL",
+        "team_colors": [
+          "#103070",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Rio Vista Little League - RVLL.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "roadrunners-volleyball-club": {
+    "name": "Roadrunners Volleyball Club",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "roadrunners-volleyball-club-roadrunner-white.png",
+        "label": "roadrunner white",
+        "team_colors": [
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Roadrunners Volleyball Club - roadrunner white.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "saguaro": {
+    "name": "Saguaro",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "saguaro-sag-u-football-outline.png",
+        "label": "SAG U football outline",
+        "team_colors": [
+          "#F0B030",
+          "#F0F0D0"
+        ],
+        "source": "NAS Team Logos: Saguaro - SAG U football outline.png"
+      },
+      {
+        "file": "saguaro-sag-u-football.png",
+        "label": "SAG U football",
+        "team_colors": [
+          "#F0B030",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Saguaro - SAG U football.png"
+      },
+      {
+        "file": "saguaro-sabercat.png",
+        "label": "sabercat",
+        "team_colors": [
+          "#F0D030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Saguaro - sabercat.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "scottsdale-argonauts": {
+    "name": "Scottsdale Argonauts",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "scottsdale-argonauts-football.png",
+        "label": "football",
+        "team_colors": [
+          "#103030",
+          "#1090D0"
+        ],
+        "source": "NAS Team Logos: Scottsdale Argonauts - football.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "scottsdale-firebirds": {
+    "name": "Scottsdale Firebirds",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "scottsdale-firebirds-firebird.png",
+        "label": "firebird",
+        "team_colors": [
+          "#B03030",
+          "#F0F030"
+        ],
+        "source": "NAS Team Logos: Scottsdale Firebirds - firebird.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "shadow-mountain": {
+    "name": "Shadow Mountain",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "shadow-mountain-sm.png",
+        "label": "SM",
+        "team_colors": [
+          "#305090",
+          "#D0B030"
+        ],
+        "source": "NAS Team Logos: Shadow Mountain - SM.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "sierra-linda": {
+    "name": "Sierra Linda",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "sierra-linda-bulldog.png",
+        "label": "bulldog",
+        "team_colors": [
+          "#101030",
+          "#901030"
+        ],
+        "source": "NAS Team Logos: Sierra Linda - bulldog.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "so-swift-track-and-field": {
+    "name": "So Swift Track and Field",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "so-swift-track-and-field-panther.png",
+        "label": "panther",
+        "team_colors": [
+          "#30B0B0",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: So Swift Track and Field - panther.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "south-mountain": {
+    "name": "South Mountain",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "south-mountain-jaguar-head.png",
+        "label": "jaguar head",
+        "team_colors": [
+          "#D03030",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: South Mountain - jaguar head.png"
+      },
+      {
+        "file": "south-mountain-jaguar.png",
+        "label": "jaguar",
+        "team_colors": [
+          "#D0B070",
+          "#303030"
+        ],
+        "source": "NAS Team Logos: South Mountain - jaguar.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "south-mountain-velocity": {
+    "name": "South Mountain Velocity",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "south-mountain-velocity-script.png",
+        "label": "script",
+        "team_colors": [
+          "#10B0F0",
+          "#F030F0"
+        ],
+        "source": "NAS Team Logos: South Mountain Velocity - script.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "south-pop-warner-jaguars": {
+    "name": "South Pop Warner Jaguars",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "south-pop-warner-jaguars-a-jaguar.png",
+        "label": "A jaguar",
+        "team_colors": [
+          "#101050",
+          "#B01010"
+        ],
+        "source": "NAS Team Logos: South Pop Warner Jaguars - A jaguar.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "southside-wildcats": {
+    "name": "SouthSide Wildcats",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "southside-wildcats-wildcat.png",
+        "label": "wildcat",
+        "team_colors": [
+          "#105090",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: SouthSide Wildcats - wildcat.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "southside-trojans": {
+    "name": "Southside Trojans",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "southside-trojans-football-helmet.png",
+        "label": "football helmet",
+        "team_colors": [
+          "#F0D010"
+        ],
+        "source": "NAS Team Logos: Southside Trojans - football helmet.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "southwest-suns": {
+    "name": "Southwest Suns",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "southwest-suns-football-badge.png",
+        "label": "football badge",
+        "team_colors": [
+          "#503070",
+          "#F07010"
+        ],
+        "source": "NAS Team Logos: Southwest Suns - football badge.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "st-agnes-summer-league": {
+    "name": "St Agnes Summer League",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "st-agnes-summer-league-badge.png",
+        "label": "badge",
+        "team_colors": [
+          "#107030",
+          "#F0D030"
+        ],
+        "source": "NAS Team Logos: St Agnes Summer League - badge.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "st-mary-s": {
+    "name": "St Mary's",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "st-mary-s-knight.png",
+        "label": "knight",
+        "team_colors": [
+          "#107030",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: St Mary's - knight.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "stampede-fw": {
+    "name": "Stampede FW",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "stampede-fw-bull.png",
+        "label": "bull",
+        "team_colors": [
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Stampede FW - bull.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "sunnyslope": {
+    "name": "Sunnyslope",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "sunnyslope-viking.png",
+        "label": "viking",
+        "team_colors": [
+          "#107050",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Sunnyslope - viking.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "surprise-scorpions": {
+    "name": "Surprise Scorpions",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "surprise-scorpions-football.png",
+        "label": "football",
+        "team_colors": [
+          "#301010",
+          "#D01030"
+        ],
+        "source": "NAS Team Logos: Surprise Scorpions - football.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "tar-heels": {
+    "name": "Tar Heels",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "tar-heels-ram.png",
+        "label": "ram",
+        "team_colors": [
+          "#90B0D0",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Tar Heels - ram.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "team-asa": {
+    "name": "Team ASA",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "team-asa-wordmark.png",
+        "label": "wordmark",
+        "team_colors": [
+          "#F01010",
+          "#5070D0"
+        ],
+        "source": "NAS Team Logos: Team ASA - wordmark.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "team-hustle": {
+    "name": "Team Hustle",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "team-hustle-th.png",
+        "label": "TH",
+        "team_colors": [
+          "#101010",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Team Hustle - TH.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "tempe": {
+    "name": "Tempe",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "tempe-t.png",
+        "label": "T",
+        "team_colors": [
+          "#105070",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Tempe - T.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "thee-buffs": {
+    "name": "Thee Buffs",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "thee-buffs-buffalo.png",
+        "label": "buffalo",
+        "team_colors": [
+          "#D0B090",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Thee Buffs - buffalo.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "tolleson": {
+    "name": "Tolleson",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "tolleson-t-gold.png",
+        "label": "T gold",
+        "team_colors": [
+          "#F0B010",
+          "#501010"
+        ],
+        "source": "NAS Team Logos: Tolleson - T gold.png"
+      },
+      {
+        "file": "tolleson-t-maroon.png",
+        "label": "T maroon",
+        "team_colors": [
+          "#501010"
+        ],
+        "source": "NAS Team Logos: Tolleson - T maroon.png"
+      },
+      {
+        "file": "tolleson-wolverines-script.png",
+        "label": "wolverines script",
+        "team_colors": [
+          "#F0B010",
+          "#303010"
+        ],
+        "source": "NAS Team Logos: Tolleson - wolverines script.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "tolleson-cardinals": {
+    "name": "Tolleson Cardinals",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "tolleson-cardinals-football-cardinal.png",
+        "label": "football cardinal",
+        "team_colors": [
+          "#F03030",
+          "#F0F030"
+        ],
+        "source": "NAS Team Logos: Tolleson Cardinals - football cardinal.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "top-flight": {
+    "name": "Top Flight",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "top-flight-tf.png",
+        "label": "TF",
+        "team_colors": [
+          "#F01030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Top Flight - TF.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "trevor-browne": {
+    "name": "Trevor Browne",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "trevor-browne-tgb-bruin.png",
+        "label": "TGB bruin",
+        "team_colors": [
+          "#F07030",
+          "#503010"
+        ],
+        "source": "NAS Team Logos: Trevor Browne - TGB bruin.png"
+      },
+      {
+        "file": "trevor-browne-bruin.png",
+        "label": "bruin",
+        "team_colors": [
+          "#503010",
+          "#907050"
+        ],
+        "source": "NAS Team Logos: Trevor Browne - bruin.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "trivium-prep": {
+    "name": "Trivium Prep",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "trivium-prep-knight.png",
+        "label": "knight",
+        "team_colors": [
+          "#701030",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Trivium Prep - knight.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "valley-boyz-football": {
+    "name": "Valley Boyz Football",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "valley-boyz-football-v-wings.png",
+        "label": "V wings",
+        "team_colors": [
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Valley Boyz Football - V wings.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "valley-heat-volleyball": {
+    "name": "Valley Heat Volleyball",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "valley-heat-volleyball-fireball.png",
+        "label": "fireball",
+        "team_colors": [
+          "#503070",
+          "#301010"
+        ],
+        "source": "NAS Team Logos: Valley Heat Volleyball - fireball.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "valley-vista": {
+    "name": "Valley Vista",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "valley-vista-vv-bolts.png",
+        "label": "VV bolts",
+        "team_colors": [
+          "#703070",
+          "#B070B0"
+        ],
+        "source": "NAS Team Logos: Valley Vista - VV bolts.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "vista-grande": {
+    "name": "Vista Grande",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "vista-grande-spartan-helmet.png",
+        "label": "spartan helmet",
+        "team_colors": [
+          "#B09050",
+          "#101010"
+        ],
+        "source": "NAS Team Logos: Vista Grande - spartan helmet.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "washington": {
+    "name": "Washington",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "washington-w-ram.png",
+        "label": "W ram",
+        "team_colors": [
+          "#303070",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Washington - W ram.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "west-point": {
+    "name": "West Point",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "west-point-dragon.png",
+        "label": "dragon",
+        "team_colors": [
+          "#301030",
+          "#D03030"
+        ],
+        "source": "NAS Team Logos: West Point - dragon.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "west-valley-christian": {
+    "name": "West Valley Christian",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "west-valley-christian-warriors.png",
+        "label": "warriors",
+        "team_colors": [
+          "#B09050",
+          "#103050"
+        ],
+        "source": "NAS Team Logos: West Valley Christian - warriors.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "west-valley-spartans": {
+    "name": "West Valley Spartans",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "west-valley-spartans-helmet.png",
+        "label": "helmet",
+        "team_colors": [
+          "#D0B090"
+        ],
+        "source": "NAS Team Logos: West Valley Spartans - helmet.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "western-peaks": {
+    "name": "Western Peaks",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "western-peaks-hawk.png",
+        "label": "hawk",
+        "team_colors": [
+          "#301030",
+          "#F0D030"
+        ],
+        "source": "NAS Team Logos: Western Peaks - hawk.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "westside-wave-boyz": {
+    "name": "Westside Wave Boyz",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "westside-wave-boyz-pelican.png",
+        "label": "pelican",
+        "team_colors": [
+          "#F03030",
+          "#F0B010"
+        ],
+        "source": "NAS Team Logos: Westside Wave Boyz - pelican.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "westview": {
+    "name": "Westview",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "westview-w.png",
+        "label": "W",
+        "team_colors": [
+          "#105090"
+        ],
+        "source": "NAS Team Logos: Westview - W.png"
+      },
+      {
+        "file": "westview-football-knight.png",
+        "label": "football knight",
+        "team_colors": [
+          "#105090",
+          "#5070B0"
+        ],
+        "source": "NAS Team Logos: Westview - football knight.png"
+      },
+      {
+        "file": "westview-knight-shield-white.png",
+        "label": "knight shield white",
+        "team_colors": [
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Westview - knight shield white.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "xplosion-athletics": {
+    "name": "Xplosion Athletics",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "xplosion-athletics-football-x.png",
+        "label": "football X",
+        "team_colors": [
+          "#B0D050",
+          "#303050"
+        ],
+        "source": "NAS Team Logos: Xplosion Athletics - football X.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "ymca": {
+    "name": "YMCA",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "ymca-y.png",
+        "label": "Y",
+        "team_colors": [
+          "#101010"
+        ],
+        "source": "NAS Team Logos: YMCA - Y.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
+  },
+  "youngker": {
+    "name": "Youngker",
+    "aliases": [],
+    "logos": [
+      {
+        "file": "youngker-baseball-seal.png",
+        "label": "baseball seal",
+        "team_colors": [
+          "#101010",
+          "#305030"
+        ],
+        "source": "NAS Team Logos: Youngker - baseball seal.png"
+      },
+      {
+        "file": "youngker-horse-head-old.png",
+        "label": "horse head old",
+        "team_colors": [
+          "#101010",
+          "#F0F0F0"
+        ],
+        "source": "NAS Team Logos: Youngker - horse head old.png"
+      },
+      {
+        "file": "youngker-roughriders-seal.png",
+        "label": "roughriders seal",
+        "team_colors": [
+          "#101010",
+          "#305030"
+        ],
+        "source": "NAS Team Logos: Youngker - roughriders seal.png"
+      }
+    ],
+    "preferred": {},
+    "team_color": null,
+    "used_for": []
   }
 }
