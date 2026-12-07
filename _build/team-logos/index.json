@@ -2882,7 +2882,9 @@
   },
   "tar-heels": {
     "name": "Tar Heels",
-    "aliases": [],
+    "aliases": [
+      "Grand Tar Heels"
+    ],
     "logos": [
       {
         "file": "tar-heels-ram.png",
@@ -2894,9 +2896,13 @@
         "source": "NAS Team Logos: Tar Heels - ram.png"
       }
     ],
-    "preferred": {},
-    "team_color": null,
-    "used_for": []
+    "preferred": {
+      "Football": "tar-heels-ram.png"
+    },
+    "team_color": "#7BAFD4",
+    "used_for": [
+      "Grand Tar Heels Football"
+    ]
   },
   "team-asa": {
     "name": "Team ASA",
