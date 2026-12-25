@@ -11,9 +11,35 @@
   var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var docEl = document.documentElement;
   docEl.classList.add(REDUCED ? 'pw-reduced' : 'pw-motion');
+  // Dec 24 2026: form placeholders while a 17hats form loads (no shimmer under reduced motion)
+  function formSkeletons(still) {
+    var css = document.createElement('style');
+    css.textContent = '.pw-formwrap{position:relative}.pw-formwrap.wait{min-height:560px}' +
+      '.pw-formskel{position:absolute;inset:0;z-index:3;padding:28px 24px;display:flex;flex-direction:column;gap:18px;pointer-events:none;transition:opacity .35s ease}' +
+      '.pw-formskel i{display:block;border-radius:6px;background:linear-gradient(100deg,rgba(128,128,128,.13) 30%,rgba(128,128,128,.26) 50%,rgba(128,128,128,.13) 70%);background-size:300% 100%;' +
+      (still ? '' : 'animation:pwSkel 1.4s ease-in-out infinite;') + '}' +
+      '.pw-formskel .l{height:12px;width:28%}.pw-formskel .f{height:46px;width:100%}.pw-formskel .b{height:50px;width:42%;margin-top:6px}' +
+      '.pw-formskel.done{opacity:0}@keyframes pwSkel{from{background-position:100% 0}to{background-position:0 0}}';
+    document.head.appendChild(css);
+    Array.prototype.forEach.call(document.querySelectorAll('iframe[src*="17hats.com"]'), function (fr) {
+      if (fr.parentNode.classList.contains('pw-formwrap')) return;
+      var wrap = document.createElement('div'); wrap.className = 'pw-formwrap wait';
+      fr.parentNode.insertBefore(wrap, fr); wrap.appendChild(fr);
+      var sk = document.createElement('div'); sk.className = 'pw-formskel'; sk.setAttribute('aria-hidden', 'true');
+      sk.innerHTML = '<i class="l"></i><i class="f"></i><i class="l"></i><i class="f"></i><i class="l"></i><i class="f"></i><i class="l"></i><i class="f"></i><i class="b"></i>';
+      wrap.appendChild(sk);
+      var gone = false, hide = function () { if (gone) return; gone = true; sk.classList.add('done'); wrap.classList.remove('wait'); setTimeout(function () { sk.remove(); }, 400); };
+      fr.addEventListener('load', function () { setTimeout(hide, 250); });
+      if (window.ResizeObserver) {                     // 17hats resizes its frame once the form is drawn
+        var h0 = fr.offsetHeight, ro = new ResizeObserver(function () { if (Math.abs(fr.offsetHeight - h0) > 4) { ro.disconnect(); hide(); } });
+        ro.observe(fr);
+      }
+      setTimeout(hide, 5000);                          // never leave it up if the form is slow to say it loaded
+    });
+  }
   if (REDUCED) {
     // Still enable the lightbox utility (not decoration) under reduced motion
-    onReady(function () { try { initLightbox(); } catch (e) {} });
+    onReady(function () { try { initLightbox(); } catch (e) {} try { formSkeletons(true); } catch (e) {} });
     return;
   }
 
@@ -450,9 +476,15 @@
     collect();
   }
 
+  /* ════════════════════════════════════════════════════════════
+     10. FORM SKELETON (Dec 24 2026) — while a 17hats form loads, a
+         form-shaped placeholder shimmers in its place, then fades out.
+     ════════════════════════════════════════════════════════════ */
+  function initFormSkeletons() { formSkeletons(false); }
   /* ───────────────────────────── boot ───────────────────────────── */
   onReady(function () {
     try { initProgressBar(); } catch (e) {}
+    try { initFormSkeletons(); } catch (e) {}
     try { initNavState(); } catch (e) {}
     try { initHeroEntrance(); } catch (e) {}
     try { tagReveals(); } catch (e) {}
