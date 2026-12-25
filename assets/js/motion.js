@@ -344,11 +344,50 @@
       lbImg.style.opacity = '';
       current = -1;
     }
+    // Dec 24 2026: "expand the same element": the photo grows out of the thumbnail
+    // that was tapped and shrinks back into it on close. Skipped under reduced motion.
+    var EASE = 'cubic-bezier(.2,.8,.2,1)', animating = false;
+    function visible(r) { return r.width > 0 && r.bottom > 0 && r.top < window.innerHeight; }
+    function offset(a, b) {           // transform that puts the big image (b) over the thumbnail (a)
+      var k = a.width / b.width;
+      return 'translate(' + ((a.left + a.width / 2) - (b.left + b.width / 2)) + 'px,' +
+             ((a.top + a.height / 2) - (b.top + b.height / 2)) + 'px) scale(' + k + ')';
+    }
+    function growFrom(el) {
+      if (REDUCED || !el) return;
+      var a = el.getBoundingClientRect(); if (!visible(a)) return;
+      function go() {
+        var b = lbImg.getBoundingClientRect(); if (!b.width) return;
+        lbImg.style.transition = 'none';
+        lbImg.style.transform = offset(a, b);
+        overlay.style.transition = 'none'; overlay.style.backgroundColor = 'rgba(0,0,0,0)';
+        lbImg.getBoundingClientRect();                     // commit the start position
+        lbImg.style.transition = 'transform .34s ' + EASE;
+        overlay.style.transition = 'background-color .3s ease';
+        lbImg.style.transform = ''; overlay.style.backgroundColor = '';
+        setTimeout(function () { lbImg.style.transition = ''; overlay.style.transition = ''; }, 380);
+      }
+      if (lbImg.complete && lbImg.naturalWidth) raf(go);
+      else lbImg.addEventListener('load', function () { raf(go); }, { once: true });
+    }
+    function shrinkThen(done) {
+      var el = current >= 0 ? gallery[current] : null;
+      var a = el && el.getBoundingClientRect(), b = lbImg.getBoundingClientRect();
+      if (REDUCED || !el || !visible(a) || !b.width || animating) { done(); return; }
+      animating = true;
+      lbImg.style.transition = 'transform .26s ' + EASE + ', opacity .26s ease';
+      overlay.style.transition = 'background-color .26s ease';
+      lbImg.style.transform = offset(a, b); overlay.style.backgroundColor = 'rgba(0,0,0,0)';
+      setTimeout(function () {
+        animating = false; lbImg.style.transition = ''; overlay.style.transition = ''; overlay.style.backgroundColor = '';
+        done();
+      }, 270);
+    }
     // Close from the X, backdrop or Esc: also drop the history entry we added
     function close() {
       if (!overlay.classList.contains('active')) return;
       if (historyPushed) { historyPushed = false; history.back(); }
-      hide();
+      shrinkThen(hide);
     }
     window.addEventListener('popstate', function () {
       if (historyPushed) { historyPushed = false; hide(); }
@@ -385,6 +424,7 @@
         collect();
         var idx = gallery.indexOf(t);
         show(idx < 0 ? 0 : idx);
+        growFrom(t);
       }
     });
 

@@ -43,6 +43,19 @@
       line-height: 1.7;
       margin-bottom: 32px;
     }
+    /* Dec 24 2026: pulse to confirm: the circle pops in, the check draws itself, one soft ring pulses out */
+    .success-check { position: relative; animation: pwOkPop .45s cubic-bezier(.2,1.4,.4,1) both; }
+    .success-check::after { content: ""; position: absolute; inset: -2px; border-radius: 50%; border: 2px solid var(--ember);
+      animation: pwOkRing .9s ease-out .35s both; pointer-events: none; }
+    .success-check svg path { stroke-dasharray: 24; stroke-dashoffset: 24; animation: pwOkDraw .4s ease-out .25s forwards; }
+    @keyframes pwOkPop { from { transform: scale(.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    @keyframes pwOkDraw { to { stroke-dashoffset: 0; } }
+    @keyframes pwOkRing { from { transform: scale(1); opacity: .7; } to { transform: scale(1.7); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .success-check, .success-check::after { animation: none; }
+      .success-check::after { display: none; }
+      .success-check svg path { animation: none; stroke-dashoffset: 0; }
+    }
   </style>
 </head>
 <body>
@@ -64,11 +77,11 @@
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
     </div>
     <h1 class="success-title">Request <em>Received.</em></h1>
-    <p class="success-sub">Thanks for your banner request. We've received your details and we'll follow up within 1-2 business days with a quote or invoice — whichever fits how you're paying.</p>
+    <p class="success-sub">Thanks for your banner request. We've received your details and we'll follow up within 1 business day with a quote or invoice — whichever fits how you're paying.</p>
     <a href="/" class="btn-primary">Back to Home</a>
   </div>
 </div>
 
-<script src="/assets/js/motion.js?v=4" defer></script>
+<script src="/assets/js/motion.js?v=5" defer></script>
 </body>
 </html>
